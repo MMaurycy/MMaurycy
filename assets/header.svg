@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="196" viewBox="0 0 920 196" role="img" aria-label="Marcin Przybylski | Cybersecurity and DevSecOps">
+<rect width="920" height="196" rx="14" fill="#0d131b"/>
+<path stroke="#27343f" d="M0 39H920"/>
+<g fill="#4ade80"><circle cx="23" cy="20" r="5"/><circle cx="41" cy="20" r="5" opacity=".65"/><circle cx="59" cy="20" r="5" opacity=".35"/></g>
+<g fill="#9cafbf" font-family="monospace" font-size="14"><text x="88" y="25">marcin@warsaw: ~/profile</text><text x="884" y="25" text-anchor="end">bash</text>
+<text fill="#73f59e" x="30" y="79">$ whoami</text>
+<text x="28" y="128" font-size="43" font-family="Arial,sans-serif" font-weight="bold" fill="#f3f6fa">Marcin Przybylski</text>
+<text x="31" y="166" fill="#73f59e" font-size="19">Cybersecurity &amp; DevSecOps Engineer</text>
+<rect x="417" y="150" width="10" height="20" fill="#73f59e"><animate attributeName="opacity" values="1;0;1" dur="1.5s" repeatCount="indefinite"/></rect>
+<path stroke="#355e50" stroke-width="2" d="M585 118H680L737 76H852M680 118L737 160H852M680 118H852" fill="none"/>
+<g stroke="#73f59e" stroke-width="2" fill="#0d131b"><circle cx="585" cy="118" r="7"/><circle cx="680" cy="118" r="7"/><circle cx="852" cy="118" r="7"/><circle cx="852" cy="76" r="7"/><circle cx="852" cy="160" r="7"/></g>
+<circle fill="#73f59e" r="4"><animateMotion path="M585 118H680L737 76H852" dur="4s" repeatCount="indefinite"/></circle>
+<text x="562" y="95">commit</text><text x="748" y="69">SAST</text><text x="748" y="111">secrets</text><text x="748" y="153">image</text></g></svg>
