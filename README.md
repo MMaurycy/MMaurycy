@@ -1,159 +1,81 @@
+![Marcin Przybylski — Cybersecurity i DevSecOps, Warszawa](assets/header.svg)
+
 <div align="center">
 
-```
- __  __                 _         ____             _         _         _    _ 
-|  \/  | __ _ _ __ ___ (_)_ __   |  _ \ _ __ _______| |__  _  _| |_ ___ | |__(_)
-| |\/| |/ _` | '__/ __|| | '_ \  | |_) | '__|_  / _ | '_ \| || | '__/ __|| / /|
-| |  | | (_| | | | (__ | | | | | |  __/| |   / | (_| | | | || | | \__ \|   < 
-|_|  |_|\__,_|_|  \___||_|_| |_| |_|   |_|  /___\__,_|_| |_|\_,_|_| |___/|_|\_\
-```
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=750&lines=Booting+profile.sh+...;Loading+data_engineering+module...;Mounting+%2Fhome%2Fmarcin...;system+ready.+welcome+back." alt="Typing SVG" />
-
-![Uptime](https://img.shields.io/badge/UPTIME-3y_2sem-39FF14?style=for-the-badge&labelColor=0D1117)
-![Status](https://img.shields.io/badge/STATUS-ACTIVE-39FF14?style=for-the-badge&labelColor=0D1117)
-![Load](https://img.shields.io/badge/LOAD-inzynierka.exe-39FF14?style=for-the-badge&labelColor=0D1117)
-![Views](https://komarev.com/ghpvc/?username=MMaurycy&label=CONNECTIONS&color=39FF14&style=for-the-badge&labelColor=0D1117)
+[LinkedIn](https://www.linkedin.com/in/marcin-przybylski-522814312/) · [E-mail](mailto:marmaurprzybylski@gmail.com) · [Repozytoria](https://github.com/MMaurycy?tab=repositories)
 
 </div>
 
-<br>
+## `$ whoami`
+
+Cześć, jestem Marcin. Zajmuję się bezpieczeństwem aplikacji i serwerów Linux. Lubię moment, w którym z pytania „dlaczego to znowu się stało?” powstaje skrypt, który następnym razem wykryje problem za mnie.
+
+Na co dzień rozwijam standardy skanowania kodu, automatyzuję kontrole w CI/CD i zarządzam podatnościami. Po godzinach sprawdzam, co da się zbudować na jednym laptopie. Razem z zespołem uruchomiliśmy na nim cały proces od zmiany kodu po podpisanie obrazu kontenera.
+
+## `$ ls ~/projects`
+
+### [01 · Laboratorium DevSecOps](https://github.com/MMaurycy/CI-CD-Jenkins-SonarQube-GitLab)
+
+**Co powinno zatrzymać wydanie aplikacji?** W ramach projektu zespołowego na Politechnice Rzeszowskiej zbudowaliśmy lokalne środowisko CI/CD w kontenerach Podmana bez uprawnień roota. Pipeline sprawdza jakość kodu, szuka sekretów i skanuje obraz pod kątem podatności. Nieudana kontrola blokuje wydanie. W naszych testach pełny proces dla gałęzi `main`, wraz z podpisaniem wydania, trwał **53–74 s**.
+
+`GitLab CE` `Jenkins` `SonarQube` `Gitleaks` `Trivy` `Cosign` `Podman`
+
+### [02 · Netwatch](https://github.com/MMaurycy/netwatch)
+
+**Co dzieje się w mojej sieci?** Piszę w Pythonie monitor sieciowy, który pozwala sprawdzać połączenia, porty i urządzenia widoczne w sieci lokalnej.
+
+`Python` `Linux` `Networking`
+
+### [03 · WSP Solver](https://github.com/MMaurycy/wsp)
+
+**Jak rozmieścić gości przy stołach, gdy każdy ma inne preferencje?** W pracy inżynierskiej połączyłem algorytmy optymalizacji, w tym Tabu Search, z REST API i interaktywnym planem stołów. Można porównać wyniki różnych algorytmów i zobaczyć, jak zmienia się układ sali.
+
+`Python` `FastAPI` `Streamlit` `PostgreSQL` `Docker`
+
+## `$ systemctl status work.service`
+
+**IS Cybersecurity / DevSecOps Engineer** · Toyota Central Europe · od lipca 2025, początkowo na praktykach
+
+- **Bezpieczeństwo kodu** — opracowałem standard skanowania w SonarQube i zintegrowałem go z Jenkinsem. Zmiany, które nie spełniają kryteriów jakości, nie przechodzą do wdrożenia.
+- **Infrastruktura Linux** — po samodzielnej migracji SUSE Multi-Linux Manager zarządzam aktualizacjami serwerów Oracle Linux i Ubuntu. Weryfikuję podatności i wdrażam poprawki.
+- **Niezawodność** — napisałem skrypty porównujące konfiguracje węzłów HAProxy. Pomagają wykrywać różnice w regułach ruchu przed przełączeniem usług.
+- **Bezpieczeństwo poczty** — stworzyłem w Pythonie narzędzie do analizy raportów DMARC. Wskazuje błędy SPF i DKIM oraz pomaga znaleźć nieautoryzowane źródła wysyłki.
 
 ## `$ neofetch`
 
-```
-                    #####              marcin@rzeszow
-                   #######             ---------------
-                   ##O#O##             OS: Politechnika Rzeszowska [PRz-6.sem]
-                   #######             Host: Inzynieria i Analiza Danych
-                 ###########           Kernel: 3rd-year-student
-                #############          Shell: /bin/bash (Linux native)
-               ###############         DE: Oracle APEX / SSMS / RStudio
-              #################        Terminal: root@datalab
-                                        CPU: coffee-fueled analytical thinking
-                                        Memory: SQL, Python, R w pamięci podręcznej
-                                        Disk: /var/log/wedding_seating_problem
-```
+<img alt="neofetch" src="assets/neofetch.svg">
 
-<br>
+Studiuję na **Politechnice Rzeszowskiej im. Ignacego Łukasiewicza**. W Kole Naukowym Machine Learning byłem administratorem serwerów koła i współtworzyłem rozwiązanie wspierające diagnostykę weterynaryjną. Interesuje mnie też wykorzystanie AI do automatyzacji codziennej pracy.
 
-## `$ systemctl status research.service`
+<details>
+<summary><strong>$ tail -f interests.log</strong> · dane, uczenie maszynowe i hackathony</summary>
 
-```ini
-[unit]
-Description   = Praca inżynierska — Wedding Seating Problem
-Method        = Algorytmy kolorowania grafów
-Repository    = ~/wsp
-Status        = ● active (running)
-Since         = semestr 6
+- [Mückenkiller · 9th CASSINI Hackathon](https://github.com/MMaurycy/9th-CASSINI-Hackathon-Space-for-Healthcare) — zespołowy projekt o ryzyku chorób przenoszonych przez komary.
+- [Rynek złota w latach 2013–2025](https://github.com/MMaurycy/gold-market-analisys) — analiza w R. Jak zmienia się rola złota w okresach niepewności? Modele VAR, GARCH i SVAR.
+- [Analiza map nacisku stóp](https://github.com/MMaurycy/Analiza-PCA-Map-Nacisku-Stop) — zastosowanie analizy głównych składowych (PCA).
+- [Uczenie ze wzmocnieniem](https://github.com/MMaurycy/Uczenie-ze-Wzmocnieniem-Q-learning-DQN-Taxi-LunarLander) — Q-learning i DQN w środowiskach Taxi i LunarLander.
 
-[unit]
-Description   = Kolo Naukowe Machine Learning @ PRz
-Task          = Diagnostyka weterynaryjna wspierana przez AI
-Goal          = Przyspieszenie i usprawnienie procesu diagnozy
-Status        = ● active (running)
-```
-
-<br>
-
-## `$ tail -f interests.log`
-
-```log
-[INFO]  big_data        :: przetwarzanie i analiza dużych wolumenów danych
-[INFO]  business_intel  :: dane -> decyzje biznesowe, dashboardy, raporty
-[INFO]  machine_learning:: modele predykcyjne, systemy uczące się
-[WARN]  ai_systems      :: rozwój w toku — apetyt większy niż zasoby czasowe
-[INFO]  infra           :: administracja środowiskiem, logi, uptime > wszystko
-```
-
-<br>
+</details>
 
 ## `$ ls -la /stack/`
 
-<table width="100%">
-<tr>
-<td valign="top" width="33%">
-
-**`/languages`**
-```
-python3     ████████░░ 
-R           ███████░░░
-sql         █████████░
-```
-![Python](https://img.shields.io/badge/-Python-0D1117?style=flat-square&logo=python&logoColor=39FF14)
-![R](https://img.shields.io/badge/-R-0D1117?style=flat-square&logo=r&logoColor=39FF14)
-![SQL](https://img.shields.io/badge/-SQL-0D1117?style=flat-square&logo=postgresql&logoColor=39FF14)
-
-</td>
-<td valign="top" width="33%">
-
-**`/databases`**
-```
-mssql       ████████░░
-mysql       ███████░░░
-oracle_apex ██████░░░░
-```
-![MSSQL](https://img.shields.io/badge/-MSSQL-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=39FF14)
-![MySQL](https://img.shields.io/badge/-MySQL-0D1117?style=flat-square&logo=mysql&logoColor=39FF14)
-![Oracle](https://img.shields.io/badge/-Oracle%20APEX-0D1117?style=flat-square&logo=oracle&logoColor=39FF14)
-
-</td>
-<td valign="top" width="33%">
-
-**`/environment`**
-```
-linux       █████████░
-git         ███████░░░
-latex       ██████░░░░
-```
-![Linux](https://img.shields.io/badge/-Linux-0D1117?style=flat-square&logo=linux&logoColor=39FF14)
-![Excel](https://img.shields.io/badge/-Excel-0D1117?style=flat-square&logo=microsoftexcel&logoColor=39FF14)
-![LaTeX](https://img.shields.io/badge/-LaTeX-0D1117?style=flat-square&logo=latex&logoColor=39FF14)
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## `$ htop`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=MMaurycy&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=8b949e&border_radius=6" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MMaurycy&theme=github-dark-blue&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&border_radius=6" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MMaurycy&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=8b949e&border_radius=6" width="48%" />
-
-</div>
-
-
-<br>
+| Obszar | Narzędzia i technologie |
+|:--|:--|
+| `security` | SonarQube, Gitleaks, NeuVector, Nessus, OWASP ZAP, Microsoft Defender for Endpoint |
+| `infra` | Oracle Linux, Ubuntu, SUSE Multi-Linux Manager, Salt, HAProxy, Palo Alto, Hazelcast |
+| `ci-cd` | Git, GitLab, Jenkins, Azure DevOps, Docker, Podman, Playwright |
+| `monitoring` | Nagios, Prometheus, Grafana, ELK |
+| `code` | Python, Bash, SQL, R, FastAPI, Streamlit |
+| `data` | PostgreSQL, MySQL, SQL Server, Oracle APEX, RStudio |
 
 ## `$ cat /etc/contact.conf`
 
-```conf
-protocol   = mailto
-endpoint   = mar.przybylski@o2.pl
-encryption = TLS
-status     = LISTENING
+Chcesz porozmawiać o DevSecOps, bezpieczeństwie aplikacji albo którymś z projektów? Napisz do mnie.
+
+[marmaurprzybylski@gmail.com](mailto:marmaurprzybylski@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marcin-przybylski-522814312/) · [Wszystkie repozytoria](https://github.com/MMaurycy?tab=repositories)
+
+```console
+$ exit
+Dzięki za odwiedziny! 👋
+Connection to marcin@warsaw closed.
 ```
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/-mar.przybylski@o2.pl-0D1117?style=for-the-badge&logo=gmail&logoColor=39FF14)](mailto:mar.przybylski@o2.pl)
-
-</div>
-
-<br>
-
-<div align="center">
-
-```
-$ shutdown -r "dzieki za odwiedziny"
-Broadcast message: connection closed by remote host.
-```
-
-![Footer](https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,100:39FF14&height=100&section=footer)
-
-</div>
